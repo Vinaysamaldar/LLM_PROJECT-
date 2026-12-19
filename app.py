@@ -15,13 +15,13 @@ with st.sidebar:
 
     st.title("⚙️ Settings")
 
-    role = st.selectbox(
+    PROFILE= st.selectbox(
         "Profile",
         ["Name", "Age", "DOB"]
     )
 
 
-    generate = st.button("Generate")
+    generate = st.button("Setting")
 client = Groq(api_key = key)
 if st.button("Generate"):
   response = client.chat.completions.create(
