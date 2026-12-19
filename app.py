@@ -54,14 +54,14 @@ if section == "Page Info":
   5. Click Generate.
   """)
 
-  st.sidebar.info("Developed by Rahul G")
+  st.sidebar.info("Developed by VINAY V")
   st.sidebar.caption("Version 1.0 | 2026")
 
 elif section == "Profile":
 
   st.sidebar.header("👨‍💻 Developer Profile")
 
-  st.sidebar.subheader("Rahul G")
+  st.sidebar.subheader("VINAY V")
 
   st.sidebar.write("Aspiring AI Engineer | Machine Learning Enthusiast | FinTech Developer")
 
@@ -77,9 +77,9 @@ elif section == "Profile":
 
   st.sidebar.subheader("🎓 Academic Information")
 
-  st.sidebar.write("**Name:** Rahul G")
-  st.sidebar.write("**USN:** 1SV24AI031")
-  st.sidebar.write("**CGPA:** 8.5")
+  st.sidebar.write("**Name:** VINAY V")
+  st.sidebar.write("**USN:** 1SV24AI048")
+  st.sidebar.write("**CGPA:** 7.5")
   st.sidebar.write("**College:** Shridevi Institute of Engineering and Technology")
   st.sidebar.write("**University:** Visvesvaraya Technological University")
   st.sidebar.write("**Degree:** Bachelor of Engineering")
@@ -217,7 +217,7 @@ elif section == "Profile":
 
   st.sidebar.info("My Vision: To build innovative, intelligent and scalable AI technologies that transform finance and everyday life.")
 
-  st.sidebar.caption("Rahul G © 2026")
+  st.sidebar.caption("VINAY V0 © 2026")
 
 
 st.subheader("Interview Settings")
