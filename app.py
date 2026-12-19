@@ -13,7 +13,7 @@ nq = st.slider("Number of Questions:",1,10,1)
 prompt = "Give" +str(nq)+ "Frequently asked Interview Question with Answers for the job role" + role + "with" +difficulty+ "difficulty level"
 with st.sidebar:
 
-    st.title("⚙️ Settings")
+    st.title("MENU")
 
     PROFILE= st.selectbox(
         "Profile",
