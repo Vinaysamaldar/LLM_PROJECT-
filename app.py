@@ -2,6 +2,11 @@ import streamlit as st
 from groq import Groq
 
 st.set_page_config(page_title = "myapp_llm",layout = "centered")
+st.sidebar.title("Candidate Profile")
+profile = st.sidebar.selectbox(
+    "Profile",
+    ["Fresher", "Junior", "Mid-Level", "Senior", "Expert"]
+)
 st.title("AI Interview Assistant")
 st.caption("Launced by Guru")
 st.caption("This application generates Questions and answers for interviews")
