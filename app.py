@@ -16,21 +16,10 @@ with st.sidebar:
     st.title("⚙️ Settings")
 
     role = st.selectbox(
-        "Job Role",
-        ["Python Developer", "ML Developer", "Data Analyst",
-         "Software Engineer", "DevOps Engineer", "Network Engineer"]
+        "Profile",
+        ["Name", "Age", "DOB"]
     )
 
-    difficulty = st.selectbox(
-        "Difficulty",
-        ["Beginner", "Intermediate", "Advanced"]
-    )
-
-    model = st.selectbox(
-        "Model",
-        ["qwen/qwen3.8-27b", "openai/gpt-oss-20b",
-         "openai/gpt-oss-120b"]
-    )
 
     generate = st.button("Generate")
 client = Groq(api_key = key)
