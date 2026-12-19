@@ -7,6 +7,7 @@ st.caption("Launced by Guru")
 st.caption("This application generates Questions and answers for interviews")
 role = st.selectbox("Job role",["Python Developer","ML Developer","Data Analyst","Software Engineer","DevOps Engineer","Network Engineer"])
 difficulty = st.selectbox("Difficulty",["beginner","intermediate","Advancer"])
+experience = st.slider("Years of Experience", 0, 15, 0)
 mymodel = st.selectbox("model",["qwen/qwen3.8-27b","openai/gpt-oss-20b","openai/gpt-oss-120b"])
 key = st.secrets['GROQ_API_KEY']
 nq = st.slider("Number of Questions:",1,10,1)
